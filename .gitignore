@@ -1,0 +1,6 @@
+.venv/
+.env
+__pycache__/
+ingestion_state.db*
+.vscode/
+.DS_Store
