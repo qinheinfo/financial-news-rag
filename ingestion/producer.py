@@ -1,3 +1,5 @@
+import logging
+import requests
 import json
 import time
 import sys
@@ -11,13 +13,21 @@ from state import init_db, is_sent, mark_sent
 
 TICKERS = ["TSLA", "AAPL", "NVDA"]
 POLL_INTERVAL = 60
+TOPIC = os.getenv("KAFKA_TOPIC", "financial-news")
+MAX_CONSECUTIVE_FAILURES = 5
+
+logger = logging.getLogger(__name__)
+
+
+class DeliveryError(RuntimeError):
+    pass
 
 producer = Producer({
     "bootstrap.servers": os.getenv(
         "KAFKA_BOOTSTRAP_SERVERS",
         "localhost:39092"
     ),
-    "message.timeout.ms": 10000
+    "message.timeout.ms": 10000,
     "broker.address.family": "v4",
 })
 
@@ -29,7 +39,7 @@ def send_article(article):
         result.append((err, msg))
 
     producer.produce(
-        topic="financial-news",
+        topic=TOPIC,
         key=article["ticker"],
         value=json.dumps(article).encode("utf-8"),
         callback=delivery_report
@@ -38,12 +48,12 @@ def send_article(article):
     remaining = producer.flush(15)
 
     if remaining != 0 or not result:
-        raise RuntimeError("Delivery timed out")
+        raise DeliveryError("Delivery timed out")
 
     err, msg = result[0]
 
     if err is not None:
-        raise RuntimeError(str(err))
+        raise DeliveryError(str(err))
 
     print(
         f"Delivered | {article['article_id']} | "
@@ -77,8 +87,69 @@ def poll_once(conn):
             f"Sent={sent}, Skipped={skipped}"
         )
 
+def is_retryable(error):
+    if isinstance(error, requests.HTTPError):
+        response = error.response
+
+        if response is None:
+            return False
+
+        status = response.status_code
+
+        return status == 429 or 500 <= status < 600
+
+    return isinstance(
+        error,
+        (
+            DeliveryError,
+            requests.Timeout,
+            requests.ConnectionError,
+        ),
+    )
+
+
+def run_forever(conn):
+    consecutive_failures = 0
+
+    while True:
+        try:
+            poll_once(conn)
+
+        except (
+            DeliveryError,
+            requests.Timeout,
+            requests.ConnectionError,
+            requests.HTTPError,
+        ) as error:
+
+            if not is_retryable(error):
+                raise
+
+            consecutive_failures += 1
+
+            logger.warning(
+                "Polling failed (%s): %d/%d",
+                type(error).__name__,
+                consecutive_failures,
+                MAX_CONSECUTIVE_FAILURES,
+            )
+
+            if consecutive_failures >= MAX_CONSECUTIVE_FAILURES:
+                logger.error("Maximum consecutive failures reached")
+                raise
+
+        else:
+            consecutive_failures = 0
+
+        logger.info("Waiting %d seconds", POLL_INTERVAL)
+        time.sleep(POLL_INTERVAL)
 
 def main():
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s | %(levelname)s | %(message)s",
+    )
+
     conn = init_db()
 
     try:
@@ -86,10 +157,7 @@ def main():
             poll_once(conn)
             return
 
-        while True:
-            poll_once(conn)
-            print("Waiting 60 seconds...")
-            time.sleep(POLL_INTERVAL)
+        run_forever(conn)
 
     except KeyboardInterrupt:
         print("Producer stopped.")
