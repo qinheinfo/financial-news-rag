@@ -4,3 +4,6 @@ __pycache__/
 ingestion_state.db*
 .vscode/
 .DS_Store
+# RAG side
+experiments/logs/
+chroma-data/
