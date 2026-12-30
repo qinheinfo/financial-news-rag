@@ -1,0 +1,225 @@
+--- Mode: cold | Messages: 100 | Run: 1 ---
+
+--- Benchmark Results ---
+Messages: 100
+Delivered: 100
+Failed: 0
+Pending: 0
+Elapsed time: 0.521 s
+Throughput: 191.76 events/s
+Average latency: 520.67 ms
+P95 latency: 521.11 ms
+Max latency: 521.17 ms
+--- Mode: cold | Messages: 100 | Run: 2 ---
+
+--- Benchmark Results ---
+Messages: 100
+Delivered: 100
+Failed: 0
+Pending: 0
+Elapsed time: 0.517 s
+Throughput: 193.46 events/s
+Average latency: 516.15 ms
+P95 latency: 516.57 ms
+Max latency: 516.62 ms
+--- Mode: cold | Messages: 100 | Run: 3 ---
+
+--- Benchmark Results ---
+Messages: 100
+Delivered: 100
+Failed: 0
+Pending: 0
+Elapsed time: 0.521 s
+Throughput: 192.04 events/s
+Average latency: 519.92 ms
+P95 latency: 520.46 ms
+Max latency: 520.50 ms
+--- Mode: cold | Messages: 1000 | Run: 1 ---
+
+--- Benchmark Results ---
+Messages: 1000
+Delivered: 1000
+Failed: 0
+Pending: 0
+Elapsed time: 0.523 s
+Throughput: 1910.97 events/s
+Average latency: 520.11 ms
+P95 latency: 522.24 ms
+Max latency: 522.62 ms
+--- Mode: cold | Messages: 1000 | Run: 2 ---
+
+--- Benchmark Results ---
+Messages: 1000
+Delivered: 1000
+Failed: 0
+Pending: 0
+Elapsed time: 0.521 s
+Throughput: 1920.08 events/s
+Average latency: 517.78 ms
+P95 latency: 519.80 ms
+Max latency: 520.09 ms
+--- Mode: cold | Messages: 1000 | Run: 3 ---
+
+--- Benchmark Results ---
+Messages: 1000
+Delivered: 1000
+Failed: 0
+Pending: 0
+Elapsed time: 0.523 s
+Throughput: 1911.06 events/s
+Average latency: 520.10 ms
+P95 latency: 522.38 ms
+Max latency: 522.67 ms
+--- Mode: cold | Messages: 10000 | Run: 1 ---
+
+--- Benchmark Results ---
+Messages: 10000
+Delivered: 10000
+Failed: 0
+Pending: 0
+Elapsed time: 0.553 s
+Throughput: 18073.92 events/s
+Average latency: 519.60 ms
+P95 latency: 534.26 ms
+Max latency: 537.25 ms
+--- Mode: cold | Messages: 10000 | Run: 2 ---
+
+--- Benchmark Results ---
+Messages: 10000
+Delivered: 10000
+Failed: 0
+Pending: 0
+Elapsed time: 0.531 s
+Throughput: 18839.36 events/s
+Average latency: 502.14 ms
+P95 latency: 518.22 ms
+Max latency: 521.07 ms
+--- Mode: cold | Messages: 10000 | Run: 3 ---
+
+--- Benchmark Results ---
+Messages: 10000
+Delivered: 10000
+Failed: 0
+Pending: 0
+Elapsed time: 0.544 s
+Throughput: 18376.13 events/s
+Average latency: 513.28 ms
+P95 latency: 530.63 ms
+Max latency: 533.65 ms
+--- Mode: warm | Messages: 100 | Run: 1 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 100
+Delivered: 100
+Failed: 0
+Pending: 0
+Elapsed time: 0.004 s
+Throughput: 23958.55 events/s
+Average latency: 3.27 ms
+P95 latency: 3.94 ms
+Max latency: 4.04 ms
+--- Mode: warm | Messages: 100 | Run: 2 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 100
+Delivered: 100
+Failed: 0
+Pending: 0
+Elapsed time: 0.004 s
+Throughput: 22390.77 events/s
+Average latency: 3.46 ms
+P95 latency: 4.20 ms
+Max latency: 4.31 ms
+--- Mode: warm | Messages: 100 | Run: 3 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 100
+Delivered: 100
+Failed: 0
+Pending: 0
+Elapsed time: 0.004 s
+Throughput: 28187.55 events/s
+Average latency: 2.77 ms
+P95 latency: 3.28 ms
+Max latency: 3.39 ms
+--- Mode: warm | Messages: 1000 | Run: 1 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 1000
+Delivered: 1000
+Failed: 0
+Pending: 0
+Elapsed time: 0.012 s
+Throughput: 84235.05 events/s
+Average latency: 6.00 ms
+P95 latency: 8.66 ms
+Max latency: 9.84 ms
+--- Mode: warm | Messages: 1000 | Run: 2 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 1000
+Delivered: 1000
+Failed: 0
+Pending: 0
+Elapsed time: 0.011 s
+Throughput: 87305.11 events/s
+Average latency: 6.70 ms
+P95 latency: 9.37 ms
+Max latency: 10.12 ms
+--- Mode: warm | Messages: 1000 | Run: 3 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 1000
+Delivered: 1000
+Failed: 0
+Pending: 0
+Elapsed time: 0.011 s
+Throughput: 89402.13 events/s
+Average latency: 5.77 ms
+P95 latency: 8.54 ms
+Max latency: 9.31 ms
+--- Mode: warm | Messages: 10000 | Run: 1 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 10000
+Delivered: 10000
+Failed: 0
+Pending: 0
+Elapsed time: 0.055 s
+Throughput: 182216.71 events/s
+Average latency: 5.17 ms
+P95 latency: 7.96 ms
+Max latency: 9.78 ms
+--- Mode: warm | Messages: 10000 | Run: 2 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 10000
+Delivered: 10000
+Failed: 0
+Pending: 0
+Elapsed time: 0.057 s
+Throughput: 175341.05 events/s
+Average latency: 5.23 ms
+P95 latency: 7.93 ms
+Max latency: 10.44 ms
+--- Mode: warm | Messages: 10000 | Run: 3 ---
+Warming up Kafka producer...
+
+--- Benchmark Results ---
+Messages: 10000
+Delivered: 10000
+Failed: 0
+Pending: 0
+Elapsed time: 0.050 s
+Throughput: 199846.62 events/s
+Average latency: 5.76 ms
+P95 latency: 10.00 ms
+Max latency: 11.71 ms
