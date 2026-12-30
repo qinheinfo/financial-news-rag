@@ -7,3 +7,7 @@ ingestion_state.db*
 # RAG side
 experiments/logs/
 chroma-data/
+# Linux native tools, models and data
+.local/
+# Downloaded third-party news
+experiments/data/

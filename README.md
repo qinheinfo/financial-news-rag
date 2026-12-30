@@ -41,6 +41,60 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## Linux without Docker
+
+Runs Kafka, Chroma and Ollama natively, with or without a GPU. Needs Java 17+,
+`curl`, `zstd`, and `uv` or Python 3.12. Binaries, models and data go to `.local/`.
+
+```bash
+./scripts/linux/setup.sh          # once: venv, Kafka, Ollama
+
+# each in its own terminal
+./scripts/linux/start-kafka.sh
+./scripts/linux/start-chroma.sh
+./scripts/linux/start-ollama.sh
+
+# once, while the servers are running
+./scripts/linux/create-topic.sh
+./scripts/linux/pull-models.sh
+```
+
+Try the RAG pipeline with synthetic articles:
+
+```bash
+source .venv/bin/activate
+python -m rag.publish_samples --set fresh
+python -m rag.consumer --idle-exit 10
+python -m rag.rag_query "What is the latest news on Tesla?" --mode streaming_recency
+```
+
+## RAG Pipeline
+
+Needs Kafka running with the topic created (see Setup), and
+[Ollama](https://ollama.com) installed and running.
+
+```bash
+# once
+pip install -r requirements.txt -r requirements-rag.txt
+ollama pull qwen3:4b-instruct
+ollama pull nomic-embed-text
+
+# each in its own terminal, with .venv activated
+chroma run --host 127.0.0.1 --port 8000 --path chroma-data
+python -m rag.consumer
+python ingestion/producer.py
+```
+
+Ask a question while news is being indexed:
+
+```bash
+python -m rag.rag_query "What is the latest news on Tesla?" --mode streaming
+```
+
+Modes: `no_rag`, `static`, `streaming`, `streaming_recency`.
+Logs are written to `experiments/logs/`: `index_latency.jsonl` (one record per
+article) and `queries.jsonl` (one record per question).
+
 ## Mock Data
 
 Publish a test article without an API key:

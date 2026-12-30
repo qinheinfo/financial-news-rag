@@ -2,6 +2,7 @@
 messages overwrite themselves (idempotent upsert) instead of creating duplicates."""
 
 from datetime import datetime
+from functools import lru_cache
 
 import chromadb
 
@@ -12,9 +13,14 @@ def to_ts(iso_string):
     return datetime.fromisoformat(iso_string).timestamp()
 
 
+@lru_cache(maxsize=1)
+def get_client():
+    """One shared client: a new one per query leaks connections until Chroma stops answering."""
+    return chromadb.HttpClient(host=config.CHROMA_HOST, port=config.CHROMA_PORT)
+
+
 def get_collection():
-    client = chromadb.HttpClient(host=config.CHROMA_HOST, port=config.CHROMA_PORT)
-    return client.get_or_create_collection(
+    return get_client().get_or_create_collection(
         name=config.CHROMA_COLLECTION,
         metadata={"hnsw:space": "cosine"},
     )
