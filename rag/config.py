@@ -35,6 +35,13 @@ RECENCY_CANDIDATES = int(os.getenv("RECENCY_CANDIDATES", "20"))
 RECENCY_WEIGHT = float(os.getenv("RECENCY_WEIGHT", "0.3"))
 RECENCY_HALF_LIFE_HOURS = float(os.getenv("RECENCY_HALF_LIFE_HOURS", "24"))
 
+# How articles are found: vector | keyword | hybrid | hybrid_rerank
+SEARCH = os.getenv("SEARCH", "vector")
+HYBRID_POOL = int(os.getenv("HYBRID_POOL", "50"))              # taken from each search before merging
+RERANK_CANDIDATES = int(os.getenv("RERANK_CANDIDATES", "20"))  # read by the reranker
+RERANK_MODEL = os.getenv("RERANK_MODEL", "BAAI/bge-reranker-base")
+RERANK_CACHE = os.getenv("RERANK_CACHE", str(ROOT / ".local" / "fastembed"))
+
 # Experiment logs (JSON lines, one record per article / per query)
 LOG_DIR = Path(os.getenv("RAG_LOG_DIR", ROOT / "experiments" / "logs"))
 INDEX_LOG = LOG_DIR / "index_latency.jsonl"

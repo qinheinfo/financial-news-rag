@@ -98,6 +98,26 @@ Modes: `no_rag`, `static`, `streaming`, `streaming_recency`.
 Logs are written to `experiments/logs/`: `index_latency.jsonl` (one record per
 article) and `queries.jsonl` (one record per question).
 
+### Search methods
+
+Set `SEARCH` in `rag/config.py`: `vector` (default), `keyword`, `hybrid` or `hybrid_rerank`.
+The same story under several tickers is shown only once.
+
+### Experiments
+
+| Script in `experiments/` | What it does |
+|---|---|
+| `replay.py` | replays 500 real articles over 14 days and asks 50 questions in four modes |
+| `search_methods.py` | compares the four search methods |
+| `half_life.py` | compares recency half-lives |
+| `run_experiments.py` | synthetic news: speed, duplicates, crash recovery, recency weight |
+| `visualization/` | writes the figures and CSV tables |
+
+Results are in `experiments/results/` (`figures/`, `csv/`, and a `summary.md` per run).
+Speed, duplicate and recovery results come from `cng5-stream-20261231`, which measures latency
+after the write to Chroma; the older `cng5-20261230` measured it just before.
+The news articles are not in the repository because they belong to their publishers.
+
 ## Mock Data
 
 Publish a test article without an API key:

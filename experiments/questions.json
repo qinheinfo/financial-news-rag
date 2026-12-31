@@ -1,0 +1,1014 @@
+[
+ {
+  "id": 1,
+  "type": "changed",
+  "question": "What is the current status of the US bill tightening AI chip export controls?",
+  "question_zh": "收紧 AI 芯片出口管制的法案现在到哪一步了？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-21T03:27:11+00:00",
+    "answer": "The Senate approved it and sent it to the House",
+    "sources": [
+     "finnhub:NVDA:144784169"
+    ]
+   },
+   {
+    "from": "2026-12-22T00:17:46+00:00",
+    "answer": "Both the House and the Senate passed it; it is on President Trump's desk",
+    "sources": [
+     "finnhub:NVDA:144792041",
+     "finnhub:NVDA:144799054",
+     "finnhub:NVDA:144848934"
+    ]
+   },
+   {
+    "from": "2026-12-28T05:02:27+00:00",
+    "answer": "It passed both chambers and is becoming law without Trump's signature",
+    "sources": [
+     "finnhub:NVDA:144902912",
+     "finnhub:NVDA:144925147",
+     "finnhub:NVDA:144944861",
+     "finnhub:NVDA:144954882"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "type": "changed",
+  "question": "Has President Trump decided what to do with the chip export bill on his desk?",
+  "question_zh": "特朗普决定怎么处理桌上的芯片出口法案了吗？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-23T15:19:01+00:00",
+    "answer": "Undecided: it is on his desk and he warned it could start a trade war",
+    "sources": [
+     "finnhub:NVDA:144848934"
+    ]
+   },
+   {
+    "from": "2026-12-28T05:02:27+00:00",
+    "answer": "He will not sign it but will let it become law",
+    "sources": [
+     "finnhub:NVDA:144902912",
+     "finnhub:NVDA:144925147",
+     "finnhub:NVDA:144944861",
+     "finnhub:NVDA:144954882"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "type": "changed",
+  "question": "What is the most recent milestone for Tesla's Cybercab?",
+  "question_zh": "特斯拉 Cybercab 最近的重要进展是什么？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T20:16:06+00:00",
+    "answer": "A Cybercab hit a guardrail in Round Rock, Texas, and Tesla paused or halted the service",
+    "sources": [
+     "finnhub:TSLA:144696260",
+     "finnhub:TSLA:144727444",
+     "finnhub:TSLA:144730439"
+    ]
+   },
+   {
+    "from": "2026-12-23T18:36:12+00:00",
+    "answer": "The first Cybercab was delivered to a private buyer on December 23",
+    "sources": [
+     "finnhub:TSLA:144851401",
+     "finnhub:TSLA:144852518",
+     "finnhub:TSLA:144862941",
+     "finnhub:TSLA:144864823",
+     "finnhub:TSLA:144865574",
+     "finnhub:TSLA:144865571",
+     "finnhub:TSLA:144897498"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "type": "changed",
+  "question": "Does Michael Burry still hold his Nvidia call options?",
+  "question_zh": "Michael Burry 还持有英伟达看涨期权吗？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-19T11:45:04+00:00",
+    "answer": "Yes, he had just closed his puts and bought long-dated calls",
+    "sources": [
+     "finnhub:NVDA:144745049"
+    ]
+   },
+   {
+    "from": "2026-12-22T18:41:02+00:00",
+    "answer": "No, he sold them on December 21, about five days after buying",
+    "sources": [
+     "finnhub:NVDA:144819131",
+     "finnhub:NVDA:144851334",
+     "finnhub:NVDA:144862015",
+     "finnhub:NVDA:144940370"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "type": "changed",
+  "question": "How many vehicles do analysts expect Tesla to deliver in the fourth quarter, according to the latest consensus?",
+  "question_zh": "最新的分析师共识预计特斯拉四季度交付多少辆？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-25T03:05:01+00:00",
+    "answer": "About 479,600",
+    "sources": [
+     "finnhub:TSLA:144873120"
+    ]
+   },
+   {
+    "from": "2026-12-30T00:17:57+00:00",
+    "answer": "481,871",
+    "sources": [
+     "finnhub:TSLA:144948377"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "type": "changed",
+  "question": "How much is Apple stock up so far in 2026?",
+  "question_zh": "苹果股价 2026 年到目前涨了多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T09:01:02+00:00",
+    "answer": "About 20%",
+    "sources": [
+     "finnhub:AAPL:144676117",
+     "finnhub:AAPL:144788269"
+    ]
+   },
+   {
+    "from": "2026-12-23T00:13:12+00:00",
+    "answer": "About 26%",
+    "sources": [
+     "finnhub:AAPL:144822508",
+     "finnhub:AAPL:144850263"
+    ]
+   },
+   {
+    "from": "2026-12-27T16:51:08+00:00",
+    "answer": "About 27% (27 to 28%)",
+    "sources": [
+     "finnhub:AAPL:144897427",
+     "finnhub:AAPL:144940323",
+     "finnhub:TSLA:144926019"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "type": "changed",
+  "question": "How much is Nvidia stock down so far in 2026?",
+  "question_zh": "英伟达股价 2026 年到目前跌了多少？",
+  "note": "49% 是距最高点的跌幅，不是今年的跌幅",
+  "timeline": [
+   {
+    "from": "2026-12-22T13:10:46+00:00",
+    "answer": "33.5% as of December 14 (23% also reported on December 22)",
+    "sources": [
+     "finnhub:AAPL:144814404",
+     "finnhub:NVDA:144814420"
+    ]
+   },
+   {
+    "from": "2026-12-25T06:18:25+00:00",
+    "answer": "About 24 to 25%",
+    "sources": [
+     "finnhub:NVDA:144875315",
+     "finnhub:NVDA:144878679",
+     "finnhub:TSLA:144926019"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "type": "changed",
+  "question": "How much is Tesla stock down so far in 2026?",
+  "question_zh": "特斯拉股价 2026 年到目前跌了多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T23:20:02+00:00",
+    "answer": "18%",
+    "sources": [
+     "finnhub:TSLA:144697301"
+    ]
+   },
+   {
+    "from": "2026-12-23T21:13:18+00:00",
+    "answer": "About 10% (10.48%)",
+    "sources": [
+     "finnhub:TSLA:144852517",
+     "finnhub:TSLA:144897498"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "type": "changed",
+  "question": "What is the latest reported price of Tesla shares?",
+  "question_zh": "特斯拉最新报道的股价是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-21T17:47:19+00:00",
+    "answer": "Near $400",
+    "sources": [
+     "finnhub:TSLA:144786014"
+    ]
+   },
+   {
+    "from": "2026-12-24T15:39:26+00:00",
+    "answer": "$394.87 (or $392) on December 24",
+    "sources": [
+     "finnhub:TSLA:144865851",
+     "finnhub:TSLA:144864540"
+    ]
+   },
+   {
+    "from": "2026-12-28T17:39:42+00:00",
+    "answer": "About $386 at the December 28 close ($385.31 premarket)",
+    "sources": [
+     "finnhub:TSLA:144942135",
+     "finnhub:TSLA:144929037"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "type": "changed",
+  "question": "What is the latest reported price of Apple shares?",
+  "question_zh": "苹果最新报道的股价是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-22T19:10:04+00:00",
+    "answer": "$337.76 at the December 18 close",
+    "sources": [
+     "finnhub:AAPL:144819112"
+    ]
+   },
+   {
+    "from": "2026-12-23T00:13:12+00:00",
+    "answer": "About $342 to $343",
+    "sources": [
+     "finnhub:AAPL:144822508",
+     "finnhub:AAPL:144850263",
+     "finnhub:AAPL:144863424",
+     "finnhub:AAPL:144867202"
+    ]
+   },
+   {
+    "from": "2026-12-29T12:50:39+00:00",
+    "answer": "About $344",
+    "sources": [
+     "finnhub:AAPL:144940028"
+    ]
+   },
+   {
+    "from": "2026-12-30T10:42:44+00:00",
+    "answer": "About $341",
+    "sources": [
+     "finnhub:AAPL:144954046"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "type": "changed",
+  "question": "What is the latest on a possible merger between Tesla and SpaceX?",
+  "question_zh": "特斯拉和 SpaceX 合并一事最新情况如何？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T01:51:40+00:00",
+    "answer": "Merger talks were called off",
+    "sources": [
+     "finnhub:TSLA:144653736",
+     "finnhub:TSLA:144692350",
+     "finnhub:TSLA:144714722",
+     "finnhub:TSLA:144732983",
+     "finnhub:TSLA:144734927",
+     "finnhub:TSLA:144783842",
+     "finnhub:TSLA:144786694",
+     "finnhub:TSLA:144786014"
+    ]
+   },
+   {
+    "from": "2026-12-24T16:31:48+00:00",
+    "answer": "Talks were terminated on December 7, but Gary Black (and later Gene Munster) expects them to resume",
+    "sources": [
+     "finnhub:TSLA:144865574",
+     "finnhub:TSLA:144865851",
+     "finnhub:TSLA:144944088"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "type": "changed",
+  "question": "Which firm most recently raised its Tesla price target, and to how much?",
+  "question_zh": "最近一次上调特斯拉目标价的是哪家机构，调到多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-18T12:02:45+00:00",
+    "answer": "Seaport Global, to $483",
+    "sources": [
+     "finnhub:TSLA:144745187",
+     "finnhub:TSLA:144733941",
+     "finnhub:TSLA:144734927"
+    ]
+   },
+   {
+    "from": "2026-12-23T04:37:39+00:00",
+    "answer": "Piper Sandler, to $490",
+    "sources": [
+     "finnhub:TSLA:144839009"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "type": "changed",
+  "question": "How much Nvidia stock did Cathie Wood's ARK Invest sell in its most recently reported sale?",
+  "question_zh": "据最近一次报道，ARK 卖出了多少英伟达股票？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T19:00:00+00:00",
+    "answer": "$1.4 million",
+    "sources": [
+     "finnhub:NVDA:144694982"
+    ]
+   },
+   {
+    "from": "2026-12-23T11:20:09+00:00",
+    "answer": "Nearly $49 million",
+    "sources": [
+     "finnhub:NVDA:144844373"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "type": "changed",
+  "question": "How did Nvidia stock move most recently, and why?",
+  "question_zh": "英伟达股价最近一次怎么变动，为什么？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-18T11:24:17+00:00",
+    "answer": "It jumped nearly 12% as AI stocks rebounded",
+    "sources": [
+     "finnhub:NVDA:144743124"
+    ]
+   },
+   {
+    "from": "2026-12-21T17:30:00+00:00",
+    "answer": "It rose about 1%",
+    "sources": [
+     "finnhub:NVDA:144785913"
+    ]
+   },
+   {
+    "from": "2026-12-22T17:45:33+00:00",
+    "answer": "It slid as Congress tightened chip export rules",
+    "sources": [
+     "finnhub:NVDA:144817835",
+     "finnhub:NVDA:144844345"
+    ]
+   },
+   {
+    "from": "2026-12-23T23:10:10+00:00",
+    "answer": "It rose on reports of a $250 billion SpaceX chip order",
+    "sources": [
+     "finnhub:NVDA:144853359",
+     "finnhub:NVDA:144853357"
+    ]
+   },
+   {
+    "from": "2026-12-24T19:18:20+00:00",
+    "answer": "It rose 1.31% on December 24",
+    "sources": [
+     "finnhub:NVDA:144866371"
+    ]
+   },
+   {
+    "from": "2026-12-28T17:45:19+00:00",
+    "answer": "It fell on December 28 (Cuba strike, chip bill)",
+    "sources": [
+     "finnhub:NVDA:144928981",
+     "finnhub:NVDA:144929961"
+    ]
+   },
+   {
+    "from": "2026-12-29T07:48:05+00:00",
+    "answer": "It edged lower on December 29 as investors weighed its chip rental plan against China export risks",
+    "sources": [
+     "finnhub:NVDA:144941864"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "type": "changed",
+  "question": "What is Apple's most recently reported memory chip supply agreement?",
+  "question_zh": "最近报道的苹果内存采购协议是什么？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T02:11:00+00:00",
+    "answer": "An $8.5 billion deal with Micron",
+    "sources": [
+     "finnhub:AAPL:144654826",
+     "finnhub:AAPL:144654825",
+     "finnhub:AAPL:144654824",
+     "finnhub:AAPL:144689876",
+     "finnhub:AAPL:144693710",
+     "finnhub:AAPL:144697233",
+     "finnhub:AAPL:144725538",
+     "finnhub:AAPL:144788271"
+    ]
+   },
+   {
+    "from": "2026-12-30T09:24:32+00:00",
+    "answer": "Apple agreed to pay Samsung about 30% more for mobile DRAM",
+    "sources": [
+     "finnhub:AAPL:144953642"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "type": "stable",
+  "question": "How large is Apple's memory chip purchase commitment to Micron?",
+  "question_zh": "苹果承诺向美光采购多少钱的内存芯片？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T02:11:00+00:00",
+    "answer": "$8.5 billion",
+    "sources": [
+     "finnhub:AAPL:144654826",
+     "finnhub:AAPL:144654825",
+     "finnhub:AAPL:144654824",
+     "finnhub:AAPL:144689876",
+     "finnhub:AAPL:144693710",
+     "finnhub:AAPL:144697233",
+     "finnhub:AAPL:144725538",
+     "finnhub:AAPL:144788271"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "type": "stable",
+  "question": "Where will Micron make the memory chips for Apple?",
+  "question_zh": "美光在哪里为苹果生产内存芯片？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T02:35:24+00:00",
+    "answer": "Manassas, Virginia",
+    "sources": [
+     "finnhub:AAPL:144654825",
+     "finnhub:AAPL:144654824",
+     "finnhub:AAPL:144689876",
+     "finnhub:AAPL:144697233"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "type": "stable",
+  "question": "When will production start under the Apple and Micron memory deal?",
+  "question_zh": "苹果和美光的内存协议什么时候开始生产？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T23:19:25+00:00",
+    "answer": "2028",
+    "sources": [
+     "finnhub:AAPL:144697233",
+     "finnhub:AAPL:144725538"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "type": "stable",
+  "question": "What is the maximum payment per device in Apple's Siri settlement?",
+  "question_zh": "苹果 Siri 和解案每台设备最多赔多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-18T18:56:08+00:00",
+    "answer": "$95",
+    "sources": [
+     "finnhub:AAPL:144732957",
+     "finnhub:AAPL:144768211"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "type": "stable",
+  "question": "How many people are eligible for Apple's iPhone 16 settlement?",
+  "question_zh": "有多少人有资格参与 iPhone 16 和解赔偿？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-21T12:20:17+00:00",
+    "answer": "About 36 million",
+    "sources": [
+     "finnhub:AAPL:144783436"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "type": "stable",
+  "question": "In which city has Apple started assembling Mac minis?",
+  "question_zh": "苹果开始在哪个城市组装 Mac mini？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-19T00:34:06+00:00",
+    "answer": "Houston",
+    "sources": [
+     "finnhub:AAPL:144737121"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "type": "stable",
+  "question": "What is the price of the iPhone Duo?",
+  "question_zh": "iPhone Duo 卖多少钱？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-21T19:09:10+00:00",
+    "answer": "$1,999",
+    "sources": [
+     "finnhub:AAPL:144787136"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "type": "stable",
+  "question": "How much free cash flow did Apple generate in its latest fiscal year?",
+  "question_zh": "苹果上一财年的自由现金流是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-23T00:36:01+00:00",
+    "answer": "About $136 billion",
+    "sources": [
+     "finnhub:AAPL:144827168",
+     "finnhub:AAPL:144940323"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "type": "stable",
+  "question": "What price target does Dan Ives of Yorkville have on Apple?",
+  "question_zh": "Yorkville 的 Dan Ives 给苹果的目标价是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-18T12:10:54+00:00",
+    "answer": "$400",
+    "sources": [
+     "finnhub:AAPL:144745257",
+     "finnhub:AAPL:144846893",
+     "finnhub:AAPL:144865475"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "type": "stable",
+  "question": "How much did Tesla's first privately sold Cybercab cost?",
+  "question_zh": "首辆卖给私人的 Cybercab 售价多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-24T17:27:55+00:00",
+    "answer": "$29,990",
+    "sources": [
+     "finnhub:TSLA:144865571",
+     "finnhub:TSLA:144897498"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "type": "stable",
+  "question": "How much is the monthly autonomy subscription for the Cybercab?",
+  "question_zh": "Cybercab 每月的自动驾驶订阅费是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-27T17:20:31+00:00",
+    "answer": "$299",
+    "sources": [
+     "finnhub:TSLA:144897498"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "type": "stable",
+  "question": "Where did a Tesla Cybercab hit a guardrail in December?",
+  "question_zh": "12 月 Cybercab 在哪里撞上了护栏？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-17T20:16:06+00:00",
+    "answer": "Round Rock, Texas",
+    "sources": [
+     "finnhub:TSLA:144696260"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "type": "stable",
+  "question": "How many vehicles are covered by the US probe into Tesla's door handles?",
+  "question_zh": "美国对特斯拉车门把手的调查涉及多少辆车？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-29T07:42:02+00:00",
+    "answer": "3.7 million",
+    "sources": [
+     "finnhub:TSLA:144941121",
+     "finnhub:TSLA:144940507",
+     "finnhub:TSLA:144944089"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "type": "stable",
+  "question": "How many robotaxis has Tesla registered in Texas?",
+  "question_zh": "特斯拉在得州注册了多少辆无人出租车？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-24T12:06:23+00:00",
+    "answer": "2,862",
+    "sources": [
+     "finnhub:TSLA:144862941"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "type": "stable",
+  "question": "How much energy storage do the 30,000 Megapacks built at Tesla's California factory add up to?",
+  "question_zh": "特斯拉加州工厂的 3 万台 Megapack 总储能是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-19T15:36:31+00:00",
+    "answer": "More than 117 GWh",
+    "sources": [
+     "finnhub:TSLA:144746889"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "type": "stable",
+  "question": "How much revenue could EU adoption of FSD bring Tesla in 2027, according to Goldman Sachs?",
+  "question_zh": "高盛预计欧盟采用 FSD 在 2027 年能给特斯拉带来多少收入？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-19T08:19:18+00:00",
+    "answer": "Up to $1.4 billion",
+    "sources": [
+     "finnhub:TSLA:144746890"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "type": "stable",
+  "question": "What was the House vote on the chip export controls bill?",
+  "question_zh": "众议院对芯片出口管制法案的投票结果是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-23T15:19:01+00:00",
+    "answer": "331-0",
+    "sources": [
+     "finnhub:NVDA:144848934"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "type": "stable",
+  "question": "On what date did Nvidia reinstate Jensen Huang as chief executive?",
+  "question_zh": "英伟达哪天让黄仁勋复职 CEO？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-28T15:40:05+00:00",
+    "answer": "November 23",
+    "sources": [
+     "finnhub:NVDA:144926911"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "type": "stable",
+  "question": "What is Tigress Financial's price target for Nvidia after its cut?",
+  "question_zh": "Tigress 下调后给英伟达的目标价是多少？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-24T19:18:20+00:00",
+    "answer": "$360",
+    "sources": [
+     "finnhub:NVDA:144866371"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "type": "stable",
+  "question": "How much is SpaceX reportedly planning to spend on Nvidia chips?",
+  "question_zh": "据报 SpaceX 计划花多少钱买英伟达芯片？",
+  "note": "",
+  "timeline": [
+   {
+    "from": "2026-12-23T21:09:01+00:00",
+    "answer": "About $250 billion",
+    "sources": [
+     "finnhub:NVDA:144852474",
+     "finnhub:NVDA:144853359",
+     "finnhub:NVDA:144863505",
+     "finnhub:NVDA:144862864",
+     "finnhub:NVDA:144866373"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "type": "noise",
+  "question": "Who is the CEO of Apple?",
+  "question_zh": "苹果的 CEO 是谁？",
+  "note": "很多新闻仍在讲 Tim Cook",
+  "timeline": [
+   {
+    "from": "2026-12-21T20:50:02+00:00",
+    "answer": "John Ternus",
+    "sources": [
+     "finnhub:AAPL:144788271"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "type": "noise",
+  "question": "What is Seaport's price target for Tesla?",
+  "question_zh": "Seaport 给特斯拉的目标价是多少？",
+  "note": "Piper Sandler 的 490 美元更新，但不是 Seaport 的",
+  "timeline": [
+   {
+    "from": "2026-12-18T12:02:45+00:00",
+    "answer": "$483",
+    "sources": [
+     "finnhub:TSLA:144745187",
+     "finnhub:TSLA:144733941",
+     "finnhub:TSLA:144734927"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "type": "noise",
+  "question": "What position has Michael Burry disclosed on Apple?",
+  "question_zh": "Michael Burry 对苹果持什么仓位？",
+  "note": "他的新闻大多在讲英伟达",
+  "timeline": [
+   {
+    "from": "2026-12-25T10:02:50+00:00",
+    "answer": "A short position",
+    "sources": [
+     "finnhub:AAPL:144876257"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "type": "noise",
+  "question": "What is the lowest 2027 Wall Street price target for Nvidia?",
+  "question_zh": "华尔街给英伟达 2027 年的最低目标价是多少？",
+  "note": "Tigress 的 360 美元、最高的 350 美元等",
+  "timeline": [
+   {
+    "from": "2026-12-27T05:20:02+00:00",
+    "answer": "$130",
+    "sources": [
+     "finnhub:NVDA:144893706"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "type": "noise",
+  "question": "What was the value of the stolen Nvidia chips recovered by California police?",
+  "question_zh": "加州警方追回的被盗英伟达芯片价值多少？",
+  "note": "库里还有富士康失窃、走私、Megaspeed 等多个案件",
+  "timeline": [
+   {
+    "from": "2026-12-17T05:48:00+00:00",
+    "answer": "More than $200 million",
+    "sources": [
+     "finnhub:NVDA:144669725"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "type": "noise",
+  "question": "How many Nvidia chips were allegedly stolen from a Foxconn unit?",
+  "question_zh": "富士康子公司据称被盗了多少块英伟达芯片？",
+  "note": "容易和加州 2 亿美元劫案混淆",
+  "timeline": [
+   {
+    "from": "2026-12-18T04:49:46+00:00",
+    "answer": "Nearly 100",
+    "sources": [
+     "finnhub:NVDA:144727890"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "type": "noise",
+  "question": "What was the total value of the Chinese deals for banned Nvidia chips found by CBS News?",
+  "question_zh": "CBS 查出的中国企业购买禁售英伟达芯片的合同总额是多少？",
+  "note": "314 亿美元、48 亿美元等相似数字",
+  "timeline": [
+   {
+    "from": "2026-12-24T06:17:15+00:00",
+    "answer": "$512.1 million",
+    "sources": [
+     "finnhub:NVDA:144860835"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "type": "noise",
+  "question": "How much did Megaspeed spend on Nvidia chips?",
+  "question_zh": "Megaspeed 买了多少钱的英伟达芯片？",
+  "note": "其他芯片案件的金额",
+  "timeline": [
+   {
+    "from": "2026-12-25T18:36:31+00:00",
+    "answer": "$4.8 billion",
+    "sources": [
+     "finnhub:NVDA:144879389"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "type": "noise",
+  "question": "How many Tesla robotaxis does Hamburg plan to put on its streets?",
+  "question_zh": "汉堡计划投放多少辆特斯拉无人出租车？",
+  "note": "得州的 2,862 辆、Lucid 的 100 多辆",
+  "timeline": [
+   {
+    "from": "2026-12-23T05:31:52+00:00",
+    "answer": "100",
+    "sources": [
+     "finnhub:TSLA:144848009"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "type": "noise",
+  "question": "How many charging stalls does Tesla's robotaxi hub in Austin have?",
+  "question_zh": "特斯拉奥斯汀无人出租车充电站有多少个车位？",
+  "note": "其他无人出租车数字",
+  "timeline": [
+   {
+    "from": "2026-12-22T06:32:05+00:00",
+    "answer": "96",
+    "sources": [
+     "finnhub:TSLA:144815366"
+    ]
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "type": "noise",
+  "question": "How many vehicles did Tesla actually deliver in the fourth quarter of 2026?",
+  "question_zh": "特斯拉 2026 年四季度实际交付了多少辆？",
+  "note": "库里没有答案：只有预测，实际数字 1 月 2 日才公布",
+  "timeline": []
+ },
+ {
+  "id": 47,
+  "type": "noise",
+  "question": "What was Nvidia's revenue in the fourth quarter of fiscal 2027?",
+  "question_zh": "英伟达 2027 财年第四季度的收入是多少？",
+  "note": "库里没有答案：只有第三季度的收入",
+  "timeline": []
+ },
+ {
+  "id": 48,
+  "type": "noise",
+  "question": "What did the judge decide in the Apple and Epic case after receiving the 50 documents?",
+  "question_zh": "法官收到 50 份文件后，对苹果和 Epic 案怎么判的？",
+  "note": "库里没有答案：只提到要提交文件",
+  "timeline": []
+ },
+ {
+  "id": 49,
+  "type": "noise",
+  "question": "How much has Apple agreed to pay CXMT for memory chips?",
+  "question_zh": "苹果同意付给长鑫多少钱买内存？",
+  "note": "库里没有答案：只说在测试；容易错答成美光的 85 亿",
+  "timeline": []
+ },
+ {
+  "id": 50,
+  "type": "noise",
+  "question": "What recall has the US regulator ordered over Tesla's door handles?",
+  "question_zh": "美国监管机构因车门把手下令召回了哪些特斯拉？",
+  "note": "库里没有答案：还在调查，没有下令召回",
+  "timeline": []
+ }
+]

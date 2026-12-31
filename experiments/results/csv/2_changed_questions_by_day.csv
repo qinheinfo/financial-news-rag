@@ -1,0 +1,13 @@
+﻿mode,day,questions_with_an_answer,correct,correct_percent
+static,2026-12-21,11,6,54.5
+static,2026-12-24,14,1,7.1
+static,2026-12-27,15,1,6.7
+static,2026-12-30,15,0,0.0
+streaming,2026-12-21,11,9,81.8
+streaming,2026-12-24,14,8,57.1
+streaming,2026-12-27,15,11,73.3
+streaming,2026-12-30,15,11,73.3
+streaming_recency,2026-12-21,11,11,100.0
+streaming_recency,2026-12-24,14,9,64.3
+streaming_recency,2026-12-27,15,10,66.7
+streaming_recency,2026-12-30,15,11,73.3

@@ -1,0 +1,1 @@
+ 15:14:26 up 78 days, 18:17,  0 user,  load average: 0.46, 0.22, 0.15

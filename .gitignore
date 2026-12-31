@@ -11,3 +11,6 @@ chroma-data/
 .local/
 # Downloaded third-party news
 experiments/data/
+# Server logs, and prompts that contain full articles
+experiments/results/**/*.log
+experiments/results/**/prompts.jsonl

@@ -95,7 +95,7 @@ def main():
 
     print(f"\n=== mode: {r['mode']} ===")
     for i, s in enumerate(r["sources"], 1):
-        print(f"[{i}] score={s['score']:.3f} sim={s['similarity']:.3f} "
+        print(f"[{i}] score={s['score']:.3f} sim={s['similarity'] or float('nan'):.3f} "
               f"age={s['age_hours']:.1f}h  {s['headline']}")
     print(f"\nAnswer:\n{r['answer']}\n")
     print(f"Timings (ms): {r['timings_ms']}")

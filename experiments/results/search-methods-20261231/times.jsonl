@@ -1,0 +1,200 @@
+{"id": 1, "search": "vector", "embed_ms": 316.9, "search_ms": 7.3, "total_ms": 324.3}
+{"id": 1, "search": "keyword", "embed_ms": 0.0, "search_ms": 4.9, "total_ms": 7.5}
+{"id": 1, "search": "hybrid", "embed_ms": 87.7, "search_ms": 7.0, "total_ms": 96.3}
+{"id": 1, "search": "hybrid_rerank", "embed_ms": 62.3, "search_ms": 9.9, "rerank_ms": 2268.4, "total_ms": 2342.4}
+{"id": 2, "search": "vector", "embed_ms": 122.2, "search_ms": 8.4, "total_ms": 130.7}
+{"id": 2, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.3, "total_ms": 9.8}
+{"id": 2, "search": "hybrid", "embed_ms": 117.6, "search_ms": 10.0, "total_ms": 130.6}
+{"id": 2, "search": "hybrid_rerank", "embed_ms": 98.2, "search_ms": 12.1, "rerank_ms": 2252.4, "total_ms": 2365.5}
+{"id": 3, "search": "vector", "embed_ms": 124.9, "search_ms": 15.3, "total_ms": 140.3}
+{"id": 3, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.4, "total_ms": 9.3}
+{"id": 3, "search": "hybrid", "embed_ms": 100.1, "search_ms": 10.4, "total_ms": 113.2}
+{"id": 3, "search": "hybrid_rerank", "embed_ms": 96.0, "search_ms": 11.4, "rerank_ms": 1899.2, "total_ms": 2009.3}
+{"id": 4, "search": "vector", "embed_ms": 109.6, "search_ms": 10.6, "total_ms": 120.4}
+{"id": 4, "search": "keyword", "embed_ms": 0.0, "search_ms": 8.3, "total_ms": 11.2}
+{"id": 4, "search": "hybrid", "embed_ms": 94.3, "search_ms": 11.3, "total_ms": 108.4}
+{"id": 4, "search": "hybrid_rerank", "embed_ms": 92.3, "search_ms": 12.5, "rerank_ms": 2122.3, "total_ms": 2230.7}
+{"id": 5, "search": "vector", "embed_ms": 135.8, "search_ms": 7.9, "total_ms": 143.8}
+{"id": 5, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.9, "total_ms": 9.6}
+{"id": 5, "search": "hybrid", "embed_ms": 118.4, "search_ms": 11.1, "total_ms": 132.3}
+{"id": 5, "search": "hybrid_rerank", "embed_ms": 104.6, "search_ms": 13.3, "rerank_ms": 1815.0, "total_ms": 1935.5}
+{"id": 6, "search": "vector", "embed_ms": 104.2, "search_ms": 8.5, "total_ms": 112.9}
+{"id": 6, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.3, "total_ms": 10.1}
+{"id": 6, "search": "hybrid", "embed_ms": 88.3, "search_ms": 11.4, "total_ms": 102.8}
+{"id": 6, "search": "hybrid_rerank", "embed_ms": 81.6, "search_ms": 13.2, "rerank_ms": 1950.9, "total_ms": 2048.6}
+{"id": 7, "search": "vector", "embed_ms": 110.2, "search_ms": 7.6, "total_ms": 118.0}
+{"id": 7, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.8, "total_ms": 9.2}
+{"id": 7, "search": "hybrid", "embed_ms": 99.7, "search_ms": 9.3, "total_ms": 112.0}
+{"id": 7, "search": "hybrid_rerank", "embed_ms": 91.0, "search_ms": 10.6, "rerank_ms": 2151.6, "total_ms": 2256.3}
+{"id": 8, "search": "vector", "embed_ms": 101.8, "search_ms": 6.0, "total_ms": 107.9}
+{"id": 8, "search": "keyword", "embed_ms": 0.0, "search_ms": 4.4, "total_ms": 6.2}
+{"id": 8, "search": "hybrid", "embed_ms": 91.1, "search_ms": 7.1, "total_ms": 100.0}
+{"id": 8, "search": "hybrid_rerank", "embed_ms": 86.3, "search_ms": 10.5, "rerank_ms": 2018.4, "total_ms": 2117.0}
+{"id": 9, "search": "vector", "embed_ms": 86.1, "search_ms": 6.5, "total_ms": 92.7}
+{"id": 9, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.0, "total_ms": 9.1}
+{"id": 9, "search": "hybrid", "embed_ms": 57.5, "search_ms": 9.7, "total_ms": 69.3}
+{"id": 9, "search": "hybrid_rerank", "embed_ms": 53.8, "search_ms": 11.4, "rerank_ms": 2131.0, "total_ms": 2198.6}
+{"id": 10, "search": "vector", "embed_ms": 93.5, "search_ms": 6.4, "total_ms": 99.9}
+{"id": 10, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.0, "total_ms": 7.3}
+{"id": 10, "search": "hybrid", "embed_ms": 83.2, "search_ms": 8.8, "total_ms": 93.9}
+{"id": 10, "search": "hybrid_rerank", "embed_ms": 76.6, "search_ms": 9.3, "rerank_ms": 2128.6, "total_ms": 2216.6}
+{"id": 11, "search": "vector", "embed_ms": 110.0, "search_ms": 8.2, "total_ms": 118.3}
+{"id": 11, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.0, "total_ms": 8.9}
+{"id": 11, "search": "hybrid", "embed_ms": 113.1, "search_ms": 7.4, "total_ms": 122.2}
+{"id": 11, "search": "hybrid_rerank", "embed_ms": 94.7, "search_ms": 8.7, "rerank_ms": 1870.5, "total_ms": 1975.9}
+{"id": 12, "search": "vector", "embed_ms": 119.9, "search_ms": 7.5, "total_ms": 127.5}
+{"id": 12, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.1, "total_ms": 7.2}
+{"id": 12, "search": "hybrid", "embed_ms": 104.8, "search_ms": 8.0, "total_ms": 114.9}
+{"id": 12, "search": "hybrid_rerank", "embed_ms": 91.2, "search_ms": 8.6, "rerank_ms": 1902.1, "total_ms": 2003.9}
+{"id": 13, "search": "vector", "embed_ms": 143.6, "search_ms": 6.7, "total_ms": 150.4}
+{"id": 13, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.0, "total_ms": 8.1}
+{"id": 13, "search": "hybrid", "embed_ms": 136.6, "search_ms": 11.2, "total_ms": 149.6}
+{"id": 13, "search": "hybrid_rerank", "embed_ms": 117.4, "search_ms": 8.2, "rerank_ms": 2265.6, "total_ms": 2392.9}
+{"id": 14, "search": "vector", "embed_ms": 108.0, "search_ms": 6.3, "total_ms": 114.4}
+{"id": 14, "search": "keyword", "embed_ms": 0.0, "search_ms": 9.7, "total_ms": 11.7}
+{"id": 14, "search": "hybrid", "embed_ms": 93.8, "search_ms": 7.8, "total_ms": 103.6}
+{"id": 14, "search": "hybrid_rerank", "embed_ms": 92.1, "search_ms": 7.7, "rerank_ms": 1960.8, "total_ms": 2062.3}
+{"id": 15, "search": "vector", "embed_ms": 114.1, "search_ms": 6.1, "total_ms": 120.3}
+{"id": 15, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.3, "total_ms": 8.3}
+{"id": 15, "search": "hybrid", "embed_ms": 97.5, "search_ms": 7.7, "total_ms": 107.6}
+{"id": 15, "search": "hybrid_rerank", "embed_ms": 91.4, "search_ms": 8.9, "rerank_ms": 2004.0, "total_ms": 2106.2}
+{"id": 16, "search": "vector", "embed_ms": 111.1, "search_ms": 9.6, "total_ms": 120.8}
+{"id": 16, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.5, "total_ms": 8.5}
+{"id": 16, "search": "hybrid", "embed_ms": 97.1, "search_ms": 14.1, "total_ms": 113.3}
+{"id": 16, "search": "hybrid_rerank", "embed_ms": 92.3, "search_ms": 11.0, "rerank_ms": 2027.4, "total_ms": 2132.6}
+{"id": 17, "search": "vector", "embed_ms": 103.4, "search_ms": 9.4, "total_ms": 112.9}
+{"id": 17, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.2, "total_ms": 7.4}
+{"id": 17, "search": "hybrid", "embed_ms": 83.3, "search_ms": 9.1, "total_ms": 94.3}
+{"id": 17, "search": "hybrid_rerank", "embed_ms": 77.8, "search_ms": 9.1, "rerank_ms": 1984.0, "total_ms": 2072.8}
+{"id": 18, "search": "vector", "embed_ms": 104.3, "search_ms": 6.3, "total_ms": 110.8}
+{"id": 18, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.7, "total_ms": 9.7}
+{"id": 18, "search": "hybrid", "embed_ms": 94.0, "search_ms": 11.5, "total_ms": 107.4}
+{"id": 18, "search": "hybrid_rerank", "embed_ms": 86.3, "search_ms": 9.6, "rerank_ms": 2013.2, "total_ms": 2111.2}
+{"id": 19, "search": "vector", "embed_ms": 116.3, "search_ms": 5.8, "total_ms": 122.2}
+{"id": 19, "search": "keyword", "embed_ms": 0.0, "search_ms": 10.8, "total_ms": 12.7}
+{"id": 19, "search": "hybrid", "embed_ms": 95.2, "search_ms": 8.1, "total_ms": 105.5}
+{"id": 19, "search": "hybrid_rerank", "embed_ms": 91.0, "search_ms": 8.4, "rerank_ms": 2061.1, "total_ms": 2162.5}
+{"id": 20, "search": "vector", "embed_ms": 111.4, "search_ms": 6.6, "total_ms": 118.1}
+{"id": 20, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.6, "total_ms": 7.6}
+{"id": 20, "search": "hybrid", "embed_ms": 98.6, "search_ms": 8.2, "total_ms": 108.8}
+{"id": 20, "search": "hybrid_rerank", "embed_ms": 81.5, "search_ms": 9.4, "rerank_ms": 1861.4, "total_ms": 1954.2}
+{"id": 21, "search": "vector", "embed_ms": 131.2, "search_ms": 5.6, "total_ms": 136.9}
+{"id": 21, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.4, "total_ms": 10.0}
+{"id": 21, "search": "hybrid", "embed_ms": 94.9, "search_ms": 7.6, "total_ms": 104.5}
+{"id": 21, "search": "hybrid_rerank", "embed_ms": 98.8, "search_ms": 8.9, "rerank_ms": 2014.7, "total_ms": 2125.2}
+{"id": 22, "search": "vector", "embed_ms": 84.3, "search_ms": 8.4, "total_ms": 92.7}
+{"id": 22, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.9, "total_ms": 10.2}
+{"id": 22, "search": "hybrid", "embed_ms": 77.4, "search_ms": 9.5, "total_ms": 88.8}
+{"id": 22, "search": "hybrid_rerank", "embed_ms": 71.8, "search_ms": 10.3, "rerank_ms": 2033.6, "total_ms": 2117.6}
+{"id": 23, "search": "vector", "embed_ms": 156.3, "search_ms": 5.5, "total_ms": 161.9}
+{"id": 23, "search": "keyword", "embed_ms": 0.0, "search_ms": 4.8, "total_ms": 6.5}
+{"id": 23, "search": "hybrid", "embed_ms": 91.6, "search_ms": 9.8, "total_ms": 105.1}
+{"id": 23, "search": "hybrid_rerank", "embed_ms": 85.9, "search_ms": 12.2, "rerank_ms": 1906.6, "total_ms": 2006.8}
+{"id": 24, "search": "vector", "embed_ms": 112.3, "search_ms": 6.3, "total_ms": 118.7}
+{"id": 24, "search": "keyword", "embed_ms": 0.0, "search_ms": 10.3, "total_ms": 12.3}
+{"id": 24, "search": "hybrid", "embed_ms": 102.0, "search_ms": 9.0, "total_ms": 112.9}
+{"id": 24, "search": "hybrid_rerank", "embed_ms": 94.7, "search_ms": 8.6, "rerank_ms": 2115.0, "total_ms": 2220.7}
+{"id": 25, "search": "vector", "embed_ms": 151.6, "search_ms": 6.1, "total_ms": 157.9}
+{"id": 25, "search": "keyword", "embed_ms": 0.0, "search_ms": 4.9, "total_ms": 6.8}
+{"id": 25, "search": "hybrid", "embed_ms": 95.0, "search_ms": 7.2, "total_ms": 104.0}
+{"id": 25, "search": "hybrid_rerank", "embed_ms": 86.3, "search_ms": 9.0, "rerank_ms": 1898.0, "total_ms": 1995.0}
+{"id": 26, "search": "vector", "embed_ms": 114.1, "search_ms": 10.7, "total_ms": 124.9}
+{"id": 26, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.1, "total_ms": 7.6}
+{"id": 26, "search": "hybrid", "embed_ms": 102.5, "search_ms": 9.6, "total_ms": 114.1}
+{"id": 26, "search": "hybrid_rerank", "embed_ms": 95.7, "search_ms": 8.2, "rerank_ms": 1912.2, "total_ms": 2018.0}
+{"id": 27, "search": "vector", "embed_ms": 108.7, "search_ms": 8.5, "total_ms": 117.3}
+{"id": 27, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.2, "total_ms": 9.1}
+{"id": 27, "search": "hybrid", "embed_ms": 94.3, "search_ms": 9.4, "total_ms": 107.8}
+{"id": 27, "search": "hybrid_rerank", "embed_ms": 93.5, "search_ms": 9.2, "rerank_ms": 1934.4, "total_ms": 2039.8}
+{"id": 28, "search": "vector", "embed_ms": 288.2, "search_ms": 6.1, "total_ms": 294.4}
+{"id": 28, "search": "keyword", "embed_ms": 0.0, "search_ms": 4.3, "total_ms": 6.3}
+{"id": 28, "search": "hybrid", "embed_ms": 95.5, "search_ms": 8.4, "total_ms": 105.5}
+{"id": 28, "search": "hybrid_rerank", "embed_ms": 114.9, "search_ms": 10.1, "rerank_ms": 1772.2, "total_ms": 1898.9}
+{"id": 29, "search": "vector", "embed_ms": 101.3, "search_ms": 7.5, "total_ms": 108.9}
+{"id": 29, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.5, "total_ms": 9.4}
+{"id": 29, "search": "hybrid", "embed_ms": 84.1, "search_ms": 8.3, "total_ms": 94.5}
+{"id": 29, "search": "hybrid_rerank", "embed_ms": 83.6, "search_ms": 9.1, "rerank_ms": 1820.0, "total_ms": 1915.0}
+{"id": 30, "search": "vector", "embed_ms": 155.8, "search_ms": 12.0, "total_ms": 167.9}
+{"id": 30, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.1, "total_ms": 7.1}
+{"id": 30, "search": "hybrid", "embed_ms": 125.4, "search_ms": 10.8, "total_ms": 138.1}
+{"id": 30, "search": "hybrid_rerank", "embed_ms": 115.9, "search_ms": 8.1, "rerank_ms": 2191.4, "total_ms": 2317.4}
+{"id": 31, "search": "vector", "embed_ms": 147.8, "search_ms": 6.1, "total_ms": 153.9}
+{"id": 31, "search": "keyword", "embed_ms": 0.0, "search_ms": 11.0, "total_ms": 12.8}
+{"id": 31, "search": "hybrid", "embed_ms": 120.8, "search_ms": 11.4, "total_ms": 134.4}
+{"id": 31, "search": "hybrid_rerank", "embed_ms": 115.9, "search_ms": 12.8, "rerank_ms": 1955.2, "total_ms": 2085.9}
+{"id": 32, "search": "vector", "embed_ms": 109.3, "search_ms": 7.3, "total_ms": 116.6}
+{"id": 32, "search": "keyword", "embed_ms": 0.0, "search_ms": 11.2, "total_ms": 13.2}
+{"id": 32, "search": "hybrid", "embed_ms": 85.1, "search_ms": 11.5, "total_ms": 98.4}
+{"id": 32, "search": "hybrid_rerank", "embed_ms": 94.7, "search_ms": 7.9, "rerank_ms": 2229.6, "total_ms": 2334.2}
+{"id": 33, "search": "vector", "embed_ms": 135.6, "search_ms": 6.2, "total_ms": 141.8}
+{"id": 33, "search": "keyword", "embed_ms": 0.0, "search_ms": 8.8, "total_ms": 11.5}
+{"id": 33, "search": "hybrid", "embed_ms": 97.5, "search_ms": 10.3, "total_ms": 110.4}
+{"id": 33, "search": "hybrid_rerank", "embed_ms": 92.4, "search_ms": 13.7, "rerank_ms": 2216.6, "total_ms": 2325.3}
+{"id": 34, "search": "vector", "embed_ms": 124.0, "search_ms": 8.3, "total_ms": 132.5}
+{"id": 34, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.5, "total_ms": 10.4}
+{"id": 34, "search": "hybrid", "embed_ms": 107.3, "search_ms": 10.8, "total_ms": 121.0}
+{"id": 34, "search": "hybrid_rerank", "embed_ms": 102.2, "search_ms": 12.9, "rerank_ms": 2134.6, "total_ms": 2252.4}
+{"id": 35, "search": "vector", "embed_ms": 116.6, "search_ms": 8.5, "total_ms": 125.2}
+{"id": 35, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.5, "total_ms": 10.5}
+{"id": 35, "search": "hybrid", "embed_ms": 99.8, "search_ms": 11.7, "total_ms": 114.3}
+{"id": 35, "search": "hybrid_rerank", "embed_ms": 93.7, "search_ms": 12.5, "rerank_ms": 1972.6, "total_ms": 2081.8}
+{"id": 36, "search": "vector", "embed_ms": 89.6, "search_ms": 8.5, "total_ms": 98.2}
+{"id": 36, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.2, "total_ms": 10.3}
+{"id": 36, "search": "hybrid", "embed_ms": 77.7, "search_ms": 11.5, "total_ms": 92.1}
+{"id": 36, "search": "hybrid_rerank", "embed_ms": 68.1, "search_ms": 12.7, "rerank_ms": 1921.8, "total_ms": 2005.5}
+{"id": 37, "search": "vector", "embed_ms": 361.8, "search_ms": 7.3, "total_ms": 369.3}
+{"id": 37, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.6, "total_ms": 8.2}
+{"id": 37, "search": "hybrid", "embed_ms": 117.1, "search_ms": 9.5, "total_ms": 128.7}
+{"id": 37, "search": "hybrid_rerank", "embed_ms": 63.3, "search_ms": 10.3, "rerank_ms": 1810.7, "total_ms": 1886.7}
+{"id": 38, "search": "vector", "embed_ms": 87.9, "search_ms": 10.2, "total_ms": 98.2}
+{"id": 38, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.6, "total_ms": 8.0}
+{"id": 38, "search": "hybrid", "embed_ms": 64.5, "search_ms": 9.5, "total_ms": 76.4}
+{"id": 38, "search": "hybrid_rerank", "embed_ms": 65.9, "search_ms": 10.6, "rerank_ms": 2025.3, "total_ms": 2103.9}
+{"id": 39, "search": "vector", "embed_ms": 111.0, "search_ms": 7.5, "total_ms": 118.6}
+{"id": 39, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.8, "total_ms": 12.0}
+{"id": 39, "search": "hybrid", "embed_ms": 101.5, "search_ms": 11.1, "total_ms": 115.5}
+{"id": 39, "search": "hybrid_rerank", "embed_ms": 92.9, "search_ms": 12.6, "rerank_ms": 1385.2, "total_ms": 1493.6}
+{"id": 40, "search": "vector", "embed_ms": 128.1, "search_ms": 8.6, "total_ms": 136.8}
+{"id": 40, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.4, "total_ms": 10.4}
+{"id": 40, "search": "hybrid", "embed_ms": 106.4, "search_ms": 11.1, "total_ms": 120.5}
+{"id": 40, "search": "hybrid_rerank", "embed_ms": 97.9, "search_ms": 13.6, "rerank_ms": 2165.6, "total_ms": 2279.8}
+{"id": 41, "search": "vector", "embed_ms": 130.1, "search_ms": 8.6, "total_ms": 138.8}
+{"id": 41, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.0, "total_ms": 9.9}
+{"id": 41, "search": "hybrid", "embed_ms": 103.3, "search_ms": 11.0, "total_ms": 117.0}
+{"id": 41, "search": "hybrid_rerank", "embed_ms": 96.9, "search_ms": 13.4, "rerank_ms": 2138.4, "total_ms": 2251.4}
+{"id": 42, "search": "vector", "embed_ms": 141.5, "search_ms": 8.4, "total_ms": 150.0}
+{"id": 42, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.2, "total_ms": 10.1}
+{"id": 42, "search": "hybrid", "embed_ms": 118.4, "search_ms": 11.4, "total_ms": 132.5}
+{"id": 42, "search": "hybrid_rerank", "embed_ms": 110.3, "search_ms": 13.1, "rerank_ms": 2118.2, "total_ms": 2244.4}
+{"id": 43, "search": "vector", "embed_ms": 208.9, "search_ms": 8.6, "total_ms": 217.7}
+{"id": 43, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.9, "total_ms": 10.0}
+{"id": 43, "search": "hybrid", "embed_ms": 98.3, "search_ms": 14.0, "total_ms": 115.1}
+{"id": 43, "search": "hybrid_rerank", "embed_ms": 94.2, "search_ms": 14.9, "rerank_ms": 1954.2, "total_ms": 2066.1}
+{"id": 44, "search": "vector", "embed_ms": 116.9, "search_ms": 12.5, "total_ms": 129.5}
+{"id": 44, "search": "keyword", "embed_ms": 0.0, "search_ms": 8.0, "total_ms": 10.1}
+{"id": 44, "search": "hybrid", "embed_ms": 99.4, "search_ms": 8.9, "total_ms": 110.2}
+{"id": 44, "search": "hybrid_rerank", "embed_ms": 92.2, "search_ms": 11.9, "rerank_ms": 1819.6, "total_ms": 1925.6}
+{"id": 45, "search": "vector", "embed_ms": 123.9, "search_ms": 11.0, "total_ms": 134.9}
+{"id": 45, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.1, "total_ms": 7.4}
+{"id": 45, "search": "hybrid", "embed_ms": 107.5, "search_ms": 8.7, "total_ms": 119.2}
+{"id": 45, "search": "hybrid_rerank", "embed_ms": 98.6, "search_ms": 8.6, "rerank_ms": 2294.1, "total_ms": 2405.1}
+{"id": 46, "search": "vector", "embed_ms": 123.3, "search_ms": 6.3, "total_ms": 129.7}
+{"id": 46, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.9, "total_ms": 8.3}
+{"id": 46, "search": "hybrid", "embed_ms": 108.8, "search_ms": 8.1, "total_ms": 119.0}
+{"id": 46, "search": "hybrid_rerank", "embed_ms": 95.4, "search_ms": 8.2, "rerank_ms": 2117.7, "total_ms": 2223.1}
+{"id": 47, "search": "vector", "embed_ms": 126.8, "search_ms": 8.6, "total_ms": 135.5}
+{"id": 47, "search": "keyword", "embed_ms": 0.0, "search_ms": 7.3, "total_ms": 10.2}
+{"id": 47, "search": "hybrid", "embed_ms": 89.4, "search_ms": 14.8, "total_ms": 107.0}
+{"id": 47, "search": "hybrid_rerank", "embed_ms": 101.1, "search_ms": 12.8, "rerank_ms": 2087.0, "total_ms": 2203.9}
+{"id": 48, "search": "vector", "embed_ms": 129.3, "search_ms": 6.4, "total_ms": 135.9}
+{"id": 48, "search": "keyword", "embed_ms": 0.0, "search_ms": 5.6, "total_ms": 7.7}
+{"id": 48, "search": "hybrid", "embed_ms": 110.4, "search_ms": 9.1, "total_ms": 121.6}
+{"id": 48, "search": "hybrid_rerank", "embed_ms": 102.9, "search_ms": 10.4, "rerank_ms": 1966.6, "total_ms": 2081.7}
+{"id": 49, "search": "vector", "embed_ms": 86.0, "search_ms": 7.4, "total_ms": 93.4}
+{"id": 49, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.3, "total_ms": 8.5}
+{"id": 49, "search": "hybrid", "embed_ms": 72.4, "search_ms": 9.0, "total_ms": 83.5}
+{"id": 49, "search": "hybrid_rerank", "embed_ms": 96.4, "search_ms": 8.1, "rerank_ms": 2107.4, "total_ms": 2214.1}
+{"id": 50, "search": "vector", "embed_ms": 117.8, "search_ms": 5.4, "total_ms": 123.3}
+{"id": 50, "search": "keyword", "embed_ms": 0.0, "search_ms": 6.3, "total_ms": 8.3}
+{"id": 50, "search": "hybrid", "embed_ms": 99.9, "search_ms": 11.6, "total_ms": 113.5}
+{"id": 50, "search": "hybrid_rerank", "embed_ms": 89.1, "search_ms": 11.1, "rerank_ms": 1916.1, "total_ms": 2018.2}

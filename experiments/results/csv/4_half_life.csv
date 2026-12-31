@@ -1,0 +1,17 @@
+﻿half_life_h,type,checks,top1,top5,old_before_new
+none,all,456,343,426,35
+none,changed,174,105,147,35
+none,stable,192,153,189,0
+none,noise,90,85,90,0
+24,all,456,341,431,22
+24,changed,174,107,156,22
+24,stable,192,153,186,0
+24,noise,90,81,89,0
+72,all,456,349,423,18
+72,changed,174,114,156,18
+72,stable,192,153,183,0
+72,noise,90,82,84,0
+168,all,456,350,423,21
+168,changed,174,112,154,21
+168,stable,192,155,182,0
+168,noise,90,83,87,0

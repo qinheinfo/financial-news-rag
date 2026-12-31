@@ -72,7 +72,9 @@ def index_batch(collection, messages, log_file):
 
     indexed_at = datetime.now(timezone.utc).isoformat()
     stored = upsert_articles(collection, articles, embeddings, indexed_at)
-    indexed_ts = to_ts(indexed_at)
+    # Taken after the write, because only now can the articles be found
+    searchable_at = datetime.now(timezone.utc).isoformat()
+    searchable_ts = to_ts(searchable_at)
 
     seen_in_batch = set()
 
@@ -87,19 +89,20 @@ def index_batch(collection, messages, log_file):
         seen_in_batch.add(article_id)
 
         record = {
-            # True when this delivery was a duplicate (article already in the index)
-            
+            # True when this delivery was a duplicate (already in the index or in this batch)
+            "redelivered": is_duplicate,
             "article_id": a["article_id"],
             "ticker": a.get("ticker"),
             "partition": msg.partition(),
             "offset": msg.offset(),
             "published_at": a["published_at"],
             "ingested_at": a["ingested_at"],
-            "indexed_at": indexed_at,
+            "indexed_at": searchable_at,
             "external_delay_s": round(to_ts(a["ingested_at"]) - to_ts(a["published_at"]), 3),
-            "pipeline_latency_s": round(indexed_ts - to_ts(a["ingested_at"]), 3),
+            "pipeline_latency_s": round(searchable_ts - to_ts(a["ingested_at"]), 3),
             "batch_size": len(articles),
             "batch_embed_ms": round(embed_ms, 1),
+            "batch_write_ms": round((searchable_ts - to_ts(indexed_at)) * 1000, 1),
         }
         log_file.write(json.dumps(record) + "\n")
     log_file.flush()

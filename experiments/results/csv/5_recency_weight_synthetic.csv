@@ -1,0 +1,15 @@
+﻿weight,type,hit1,hit5,mrr
+0.0,updated,0.438,1.0,0.719
+0.0,background,1.0,1.0,1.0
+0.05,updated,1.0,1.0,1.0
+0.05,background,1.0,1.0,1.0
+0.1,updated,1.0,1.0,1.0
+0.1,background,1.0,1.0,1.0
+0.2,updated,1.0,1.0,1.0
+0.2,background,1.0,1.0,1.0
+0.3,updated,1.0,1.0,1.0
+0.3,background,0.125,1.0,0.479
+0.5,updated,1.0,1.0,1.0
+0.5,background,0.0,0.0,0.0
+0.7,updated,0.688,0.875,0.736
+0.7,background,0.0,0.0,0.0
