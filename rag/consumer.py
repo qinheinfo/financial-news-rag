@@ -55,7 +55,17 @@ def index_batch(collection, messages, log_file):
     if not pairs:
         return 0
 
-    articles = [a for _, a in pairs]
+    # Deduplicate articles within the current batch
+    unique_articles = {}
+
+    for _, article in pairs:
+        unique_articles.setdefault(
+            article["article_id"],
+            article
+        )
+
+    articles = list(unique_articles.values())
+
     t0 = time.perf_counter()
     embeddings = ollama_client.embed([document_text(a) for a in articles])
     embed_ms = (time.perf_counter() - t0) * 1000
@@ -64,10 +74,21 @@ def index_batch(collection, messages, log_file):
     stored = upsert_articles(collection, articles, embeddings, indexed_at)
     indexed_ts = to_ts(indexed_at)
 
+    seen_in_batch = set()
+
     for msg, a in pairs:
+        article_id = a["article_id"]
+
+        is_duplicate = (
+            article_id in seen_in_batch
+            or stored[article_id] != indexed_at
+        )
+
+        seen_in_batch.add(article_id)
+
         record = {
             # True when this delivery was a duplicate (article already in the index)
-            "redelivered": stored[a["article_id"]] != indexed_at,
+            
             "article_id": a["article_id"],
             "ticker": a.get("ticker"),
             "partition": msg.partition(),
