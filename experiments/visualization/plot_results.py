@@ -321,7 +321,9 @@ def search_methods():
         for key, _, color, ink in parts:
             share = 100 * row[key] / row["checks"]
             ax.barh(y, share, left=left, height=0.56, color=color, edgecolor="white", linewidth=1.5, zorder=3)
-            if share > 4:
+            if key == "not_in_top_20":      # too narrow for a label inside
+                ax.text(101, y, f"{share:.0f}%", ha="left", va="center", color=MUTED)
+            else:
                 ax.text(left + share / 2, y, f"{share:.0f}%", ha="center", va="center", color=ink, zorder=4)
             left += share
         ms = row["median_search_ms"]
@@ -339,7 +341,7 @@ def search_methods():
            "Position of the first correct article in the search results",
            f"Real news, 45 questions checked daily for 14 days ({table[0]['checks']} checks). Qwen reads the top 5. "
            f"Answers: 50 questions on 30 December.\nMedian search time on a laptop CPU. "
-           f"Gains over Vector are within sampling error. {JUDGE_NOTE}", top=0.72, bottom=0.16)
+           f"Gains over Vector are within sampling error. Shares are rounded. {JUDGE_NOTE}", top=0.72, bottom=0.16)
 
 
 if __name__ == "__main__":
