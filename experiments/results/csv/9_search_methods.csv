@@ -1,0 +1,5 @@
+﻿search,checks,rank_1,rank_2_to_5,rank_6_to_20,not_in_top_20,questions_answered,correct,outdated,wrong,no_answer,median_search_ms
+vector,456,343,83,21,9,50,45,3,1,1,125.1
+keyword,456,326,78,34,18,50,43,4,0,3,9.2
+hybrid,456,358,71,18,9,50,42,5,1,2,110.3
+hybrid_rerank,456,380,47,20,9,50,43,5,1,1,2108.7

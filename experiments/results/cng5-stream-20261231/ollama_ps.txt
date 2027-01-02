@@ -1,0 +1,2 @@
+NAME                       ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL               
+nomic-embed-text:latest    0a109f422b47    389 MB    100% CPU     2048       llamacpp    29 minutes from now    

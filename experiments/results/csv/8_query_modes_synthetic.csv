@@ -1,0 +1,9 @@
+﻿mode,type,n,hit1,hit5,mrr,answer_correct,answer_stale,mean_context_age_h,embed_ms_p50,search_ms_p50,llm_ms_p50,total_ms_p50,total_ms_p95
+no_rag,updated,16,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,353.5,353.5,19915.0
+no_rag,background,8,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,407.4,407.4,433.0
+static,updated,16,0.0,0.0,0.0,0.0,1.0,59.9,23.0,50.8,207.3,286.7,790.0
+static,background,8,1.0,1.0,1.0,1.0,0.0,63.4,28.1,46.5,197.0,279.9,608.5
+streaming,updated,16,0.438,1.0,0.719,1.0,0.0,31.4,17.1,45.9,526.2,681.5,1143.7
+streaming,background,8,1.0,1.0,1.0,1.0,0.0,63.4,50.4,49.4,212.3,309.4,435.1
+streaming_recency,updated,16,1.0,1.0,1.0,1.0,0.0,2.2,40.7,47.5,220.5,305.1,711.2
+streaming_recency,background,8,0.125,1.0,0.479,1.0,0.0,21.3,45.3,52.0,208.4,304.0,512.6

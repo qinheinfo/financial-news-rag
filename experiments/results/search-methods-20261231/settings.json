@@ -1,0 +1,10 @@
+{
+ "finished": "2026-12-31T13:25:08.024994+00:00",
+ "articles": 500,
+ "top_k": 5,
+ "embed": "nomic-embed-text",
+ "llm": "qwen3:4b-instruct",
+ "reranker": "BAAI/bge-reranker-base",
+ "hybrid_pool": 50,
+ "rerank_candidates": 20
+}

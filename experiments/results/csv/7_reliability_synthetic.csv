@@ -1,0 +1,13 @@
+﻿test,metric,value
+dedup,unique_articles,200
+dedup,deliveries,400
+dedup,flagged_redelivered,200
+dedup,documents_in_index,200
+recovery,articles,400
+recovery,indexed_before_kill,96
+recovery,unique_indexed,400
+recovery,documents_in_index,400
+recovery,reprocessed,0
+recovery,downtime_before_restart_s,2.0
+recovery,restart_to_first_index_s,43.4
+recovery,restart_to_caught_up_s,48.9
