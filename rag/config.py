@@ -32,7 +32,7 @@ CHROMA_COLLECTION = os.getenv("CHROMA_COLLECTION", "financial_news")
 # Retrieval
 TOP_K = int(os.getenv("TOP_K", "5"))
 RECENCY_CANDIDATES = int(os.getenv("RECENCY_CANDIDATES", "20"))
-RECENCY_WEIGHT = float(os.getenv("RECENCY_WEIGHT", "0.3"))
+RECENCY_WEIGHT = float(os.getenv("RECENCY_WEIGHT", "0.1"))
 RECENCY_HALF_LIFE_HOURS = float(os.getenv("RECENCY_HALF_LIFE_HOURS", "24"))
 
 # How articles are found: vector | keyword | hybrid | hybrid_rerank

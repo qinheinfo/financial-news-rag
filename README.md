@@ -500,10 +500,10 @@ Reranking improved top-1 retrieval accuracy from 75% to 83%,
 but did not produce a corresponding improvement in final
 answer accuracy.
 
-The report's selected recency weight is 0.1, while the
-default application configuration is 0.3. Set
-`RECENCY_WEIGHT=0.1` explicitly when using the selected
-weight from the report.
+The default recency weight is 0.1, the value selected in the
+report. It can be changed with the `RECENCY_WEIGHT` environment
+variable. The archived synthetic query-mode results
+(`8_query_modes_synthetic.csv`) were measured earlier with 0.3.
 
 ## Downstream Indexing Performance
 
