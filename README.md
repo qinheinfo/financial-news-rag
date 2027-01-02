@@ -700,6 +700,14 @@ python experiments/search_methods.py answer experiments/results/my-search
 
 The reranking model is downloaded on first use.
 
+The additional test with two articles instead of five reuses the
+archived rankings, so it needs only step 1 and Ollama:
+
+```bash
+python experiments/fewer_articles.py prompts experiments/results/my-two-articles
+python experiments/search_methods.py answer experiments/results/my-two-articles
+```
+
 **4. Indexing speed, duplicates, crash recovery and recency weight**
 
 These tests use synthetic articles, so step 1 is not needed.
