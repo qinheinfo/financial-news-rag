@@ -722,8 +722,7 @@ directories at the top of `plot_results.py`.
 #### Labelling the Answers
 
 Steps 2 and 3 generate answers but do not score them. The answers
-were labelled by a separate LLM, which is named in the report,
-following the fixed rules in
+were labelled by a separate LLM, Claude Opus 5.6, following the fixed rules in
 [`experiments/JUDGING.md`](experiments/JUDGING.md) and without
 knowing which configuration had produced each answer. Some of the
 labels were also checked by hand. There is no command for this step.
