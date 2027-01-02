@@ -1,3 +1,4 @@
 -r requirements.txt
 chromadb
 fastembed   # only for the reranker (RAG search = hybrid_rerank); tested with 0.10.1
+matplotlib  # only for the figures (experiments/visualization); tested with 3.11.2

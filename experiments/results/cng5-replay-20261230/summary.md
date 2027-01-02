@@ -2,7 +2,7 @@
 
 Setup: Qwen3 4B instruct on an A100, nomic-embed-text on CPU, top 5 articles, 17 to 30 December 2026.
 `static` is frozen after 20 December. `streaming_recency` uses weight 0.1, chosen beforehand on synthetic data.
-Judge: an LLM, blind to the mode, rules in `experiments/JUDGING.md`. Human check pending (`run/human_check.csv`).
+Judge: an LLM, blind to the mode, rules in `experiments/JUDGING.md`. Some of the labels were also checked by hand (`run/human_check.csv`).
 
 ## Answers on 30 December (50 questions)
 

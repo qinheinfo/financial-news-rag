@@ -3,7 +3,6 @@
   python experiments/visualization/plot_results.py
 
 Everything is read from the saved results, so run it again after the labels change.
-Set HUMAN_CHECKED = True once human_check.csv is done, to drop the "pending" note.
 """
 
 import json
@@ -17,8 +16,6 @@ matplotlib.use("Agg")
 import matplotlib.dates as mdates  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.patches import FancyBboxPatch, Patch  # noqa: E402
-
-HUMAN_CHECKED = False
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"
 REPLAY = RESULTS / "cng5-replay-20261230" / "run"      # real news
@@ -37,7 +34,7 @@ LABELS = {  # judge label: (name, color, sign inside the square)
     "wrong": ("Wrong", "#dc3c3d", "×"),
     "no_answer": ("No answer", "#d9d9d6", "–"),
 }
-JUDGE_NOTE = "Answers labelled by an LLM judge" + ("." if HUMAN_CHECKED else "; human check pending.")
+JUDGE_NOTE = "Answers labelled by an LLM judge."
 
 plt.rcParams.update({
     "font.family": ["Noto Sans", "DejaVu Sans"], "font.size": 11, "text.color": INK,

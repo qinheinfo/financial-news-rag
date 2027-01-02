@@ -656,11 +656,101 @@ are based on `cng5-stream-20261231`, which records indexing
 latency after the write to ChromaDB.
 
 Raw third-party news articles are not redistributed in the
-repository. Exact reproduction of the historical corpus requires
-access to the original source data.
+repository. The IDs of the 500 selected articles are listed in
+[`experiments/corpus_ids.txt`](experiments/corpus_ids.txt), so the
+same corpus can be downloaded again as long as Finnhub still
+provides these articles.
 
 Synthetic producer and recovery tests do not require access
 to historical news articles.
+
+### Reproducing the RAG Experiments
+
+Kafka, ChromaDB and Ollama must be running, and both models must be
+downloaded (see Quick Start). Run all commands from the project root
+with the virtual environment active. Each experiment creates its own
+Kafka topic and ChromaDB collection, and the output directory must
+not exist yet.
+
+**1. Download the corpus** (needs `FINNHUB_API_KEY` in `.env`)
+
+```bash
+python experiments/fetch_news.py --start 2026-12-17 --end 2026-12-30
+python experiments/build_corpus.py --ids experiments/corpus_ids.txt
+```
+
+The second command prints a warning if any of the 500 articles is
+no longer available.
+
+**2. Answer quality and retrieval over time**
+
+```bash
+python experiments/replay.py --out experiments/results/my-replay
+```
+
+The retrieval results are in `summary.json` and `ranks.jsonl`, and
+the generated answers are in `answers.jsonl`.
+
+**3. Retrieval methods**
+
+```bash
+python experiments/search_methods.py retrieve experiments/results/my-search
+python experiments/search_methods.py answer experiments/results/my-search
+```
+
+The reranking model is downloaded on first use.
+
+**4. Indexing speed, duplicates, crash recovery and recency weight**
+
+These tests use synthetic articles, so step 1 is not needed.
+
+```bash
+python experiments/run_experiments.py --out experiments/results/my-run
+```
+
+**5. Figures and tables of the report**
+
+```bash
+python experiments/visualization/plot_results.py
+python experiments/visualization/export_csv.py
+```
+
+These two scripts read the archived results in `experiments/results/`
+and need no running service. To plot a new run, change the result
+directories at the top of `plot_results.py`.
+
+#### Labelling the Answers
+
+Steps 2 and 3 generate answers but do not score them. The answers
+were labelled by a separate LLM, which is named in the report,
+following the fixed rules in
+[`experiments/JUDGING.md`](experiments/JUDGING.md) and without
+knowing which configuration had produced each answer. Some of the
+labels were also checked by hand. There is no command for this step.
+The labels used in the report are archived in the `judged.jsonl`
+files under `experiments/results/`. Retrieval results do not depend
+on these labels.
+
+#### Random Seeds
+
+All seeds are fixed in the code:
+
+| Use | Script | Seed |
+|---|---|---:|
+| Selecting the 500 articles | `build_corpus.py` | 0 |
+| Shuffling the answers before labelling | `replay.py` | 1 |
+| Shuffling the answers before labelling | `search_methods.py` | 2 |
+| Synthetic questions and articles | `run_experiments.py` | 42 |
+| Synthetic load at 5, 20 and 80 articles/s | `run_experiments.py` | 5, 20, 80 |
+| Synthetic burst load | `run_experiments.py` | 0 |
+| Duplicate and recovery tests | `run_experiments.py` | 7, 11 |
+| Resampling of the questions | `half_life.py` | 0 |
+
+The language model runs at temperature 0, but its answers can still
+differ slightly between runs. When we generated 200 answers a second
+time from the same prompts, 125 were identical word for word.
+Differences of one or two correct answers are therefore not
+meaningful. Measured times also depend on the hardware.
 
 ## Current Limitations
 
